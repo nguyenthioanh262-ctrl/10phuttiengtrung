@@ -1,13 +1,13 @@
 /* VOICE: thân thiện, gọn, như trang link của một kênh học tiếng Trung
    IDEA: phong bao lì xì đỏ đựng mã 10PHUT, kẹp vào trang vở tập viết ô mễ
    PICTURE: chữ Hán to trong ô tập viết, tự viết từng nét
-   COLOUR and TYPE: giấy kem #F6F2EC, đỏ son #2F8F5B, vàng #F6C453; Be Vietnam Pro + LXGW WenKai
+   COLOUR and TYPE: nền trắng, đỏ son #2F8F5B, vàng #F6C453; Be Vietnam Pro + LXGW WenKai
    LAYOUT: một cột rộng 1120px, dải màu tràn mép, lưới thẻ chữ co theo màn hình */
 :root{color-scheme:light dark;
-  --bg:light-dark(#F6F2EC,#13110F);--paper:light-dark(#FFFFFF,#1E1B18);--sky:light-dark(#EFE6DA,#221E1A);
+  --bg:light-dark(#FFFFFF,#13110F);--paper:light-dark(#FFFFFF,#1E1B18);--sky:light-dark(#F2F8F3,#221E1A);
   --ink:light-dark(#2A1F1A,#F2EDE6);--text:light-dark(#1B1714,#F2EDE6);--muted:light-dark(#6D655C,#A99F93);
-  --seal:light-dark(#2F8F5B,#6CCB93);--seal2:#1F6B42;--gold:#F6C453;--grid:light-dark(#B5DCC1,#2F5B40);--line:light-dark(#EBE4D9,#2E2925);
-  --chip:light-dark(#F3ECE2,#2A2521);--vien:light-dark(#D7EEDD,#253A2D)}
+  --seal:light-dark(#2F8F5B,#6CCB93);--seal2:#1F6B42;--gold:#F6C453;--grid:light-dark(#B5DCC1,#2F5B40);--line:light-dark(#E4ECE5,#2E2925);
+  --chip:light-dark(#EDF6EF,#2A2521);--vien:light-dark(#D7EEDD,#253A2D)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -285,7 +285,7 @@ body.nen-trang{background:#fff}
 .ma2 p{margin:0 0 12px;font-size:15px;color:#4a3b35}
 .ma2 ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid #F0E4DE;font-size:14px;color:#6B5B53;display:grid;gap:4px}
 .band2{padding:44px 0}
-.band2.xam2{background:#FBF7F4}
+.band2.xam2{background:#F5FAF6}
 .h2-2{font-size:clamp(24px,3.4vw,30px);margin:0 0 6px}
 .phu2{color:#6B5B53;margin:0 0 18px}
 .chips2{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
