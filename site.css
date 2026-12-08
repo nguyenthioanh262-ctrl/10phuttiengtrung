@@ -240,3 +240,27 @@ footer .kh{font-size:20px;color:var(--seal)}
 
 .anh-app{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;-webkit-overflow-scrolling:touch}
 .anh-app img{flex:none;width:min(62vw,240px);height:auto;border-radius:14px;scroll-snap-align:start;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#fff}
+
+/* bài viết */
+.mh{display:block;width:100%;height:auto}
+.mh text{font-family:"Be Vietnam Pro",system-ui,sans-serif}
+.mh .kai{font-family:"LXGW WenKai","Kaiti SC","STKaiti","KaiTi",serif;font-weight:700}
+.bv{max-width:780px}
+.bv-dau h1{font-size:clamp(26px,4.2vw,40px);line-height:1.2;margin:10px 0 12px}
+.sapo{font-size:18px;color:#4a3b35;margin:0 0 18px}
+.bv-hinh{margin:0 auto 8px;max-width:520px}
+.bv-hinh figcaption{font-size:14px;color:var(--muted,#6B5B53);text-align:center;margin-top:8px;font-style:italic}
+.bv-p{font-size:17px;line-height:1.75;margin:0}
+.nho{background:#FFF4D6;border-left:5px solid var(--gold,#F6C453);border-radius:12px;padding:14px 16px;font-size:17px}
+.nho b{display:block;color:#8a5a00;font-size:14px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.goi-app{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.goi-app>div{flex:1 1 220px;display:flex;flex-direction:column;gap:2px}
+.goi-app span{font-size:14px;color:#5a4a43}
+.ds-bv{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.the-bv{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);transition:transform .15s,box-shadow .15s}
+.the-bv:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.the-bv .anh{padding:10px 10px 0}
+.the-bv .chu{padding:12px 16px 16px}
+.the-bv h3{font-size:18px;line-height:1.35;margin:4px 0 6px}
+.the-bv p{font-size:14px;color:#6B5B53;margin:0}
+.loat-bv{font-size:12px;font-weight:700;color:var(--seal,#C8231E);text-transform:uppercase;letter-spacing:.04em}
