@@ -94,13 +94,19 @@ if (o_tim) {
   const dau = nut.find(x => x.dataset.l === h);
   if (dau) dau.click(); else loc();
 }
+/* lọc nhóm app trang chủ */
+document.querySelectorAll(".chip2").forEach(bt => bt.addEventListener("click", () => {
+  document.querySelectorAll(".chip2").forEach(x => x.setAttribute("aria-pressed", x === bt ? "true" : "false"));
+  const k = bt.dataset.nhom;
+  document.querySelectorAll(".nhom").forEach(n => { n.hidden = !!k && n.dataset.nhom !== k; });
+}));
 /* nút chép mã 10PHUT */
 document.querySelectorAll("[data-copy]").forEach(bt => bt.addEventListener("click", async () => {
-  const t = bt.dataset.copy, cu = bt.textContent; let ok = false;
+  const t = bt.dataset.copy, cu = bt.innerHTML; let ok = false;
   try { await navigator.clipboard.writeText(t); ok = true; } catch (er) {
     try { const r = document.createRange(); r.selectNodeContents(document.getElementById("ma")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); ok = document.execCommand("copy"); } catch (e2) {}
   }
   bt.textContent = ok ? "Đã chép!" : "Giữ mã để chép";
-  setTimeout(() => { bt.textContent = cu; }, 1800);
+  setTimeout(() => { bt.innerHTML = cu; }, 1800);
 }));
 }

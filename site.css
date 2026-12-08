@@ -264,3 +264,58 @@ footer .kh{font-size:20px;color:var(--seal)}
 .the-bv h3{font-size:18px;line-height:1.35;margin:4px 0 6px}
 .the-bv p{font-size:14px;color:#6B5B53;margin:0}
 .loat-bv{font-size:12px;font-weight:700;color:var(--seal,#C8231E);text-transform:uppercase;letter-spacing:.04em}
+
+/* trang chủ kiểu mới */
+body.nen-trang{background:#fff}
+.hero2{background:linear-gradient(180deg,#FFF1EC,#FFF7F3);border-bottom:1px solid #F3DDD5;padding:44px 0 48px}
+.hero2-l{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+@media(min-width:900px){.hero2-l{grid-template-columns:1.35fr 1fr;gap:48px}}
+.pill2{display:inline-block;background:#fff;border:1px solid #F0D6CC;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;color:var(--seal,#C8231E)}
+.hero2 h1{font-size:clamp(28px,4.2vw,44px);line-height:1.15;margin:14px 0 14px}
+.hero2 h1 em{font-style:normal;color:var(--seal,#C8231E)}
+.hero2-trai p{font-size:17px;color:#4a3b35;max-width:52ch;margin:0 0 20px}
+.hero2-nut{display:flex;gap:10px;flex-wrap:wrap}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;border:1.5px solid #E3D3CB;background:#fff;color:var(--text);font-weight:700;text-decoration:none;font-size:16px}
+.btn2.do2{background:var(--seal,#C8231E);border-color:var(--seal,#C8231E);color:#fff}
+.ma2{background:#fff;border-radius:20px;box-shadow:0 10px 30px rgba(120,40,20,.10);padding:22px}
+.ma2 small{font-size:13px;font-weight:800;letter-spacing:.08em;color:#6B5B53}
+.ma2-o{display:flex;align-items:center;justify-content:space-between;gap:10px;border:2px dashed #E7A79D;border-radius:14px;padding:12px 12px 12px 18px;margin:12px 0 14px;background:#FFFAF8}
+.ma2-o b{font-size:clamp(26px,4vw,32px);letter-spacing:.06em;color:#2A1E1A}
+.chep2{display:inline-flex;gap:6px;align-items:center;min-height:42px;padding:0 14px;border:0;border-radius:10px;background:var(--seal,#C8231E);color:#fff;font:700 15px "Be Vietnam Pro",sans-serif;cursor:pointer;white-space:nowrap}
+.ma2 p{margin:0 0 12px;font-size:15px;color:#4a3b35}
+.ma2 ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid #F0E4DE;font-size:14px;color:#6B5B53;display:grid;gap:4px}
+.band2{padding:44px 0}
+.band2.xam2{background:#FBF7F4}
+.h2-2{font-size:clamp(24px,3.4vw,30px);margin:0 0 6px}
+.phu2{color:#6B5B53;margin:0 0 18px}
+.chips2{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.chip2{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #E3D3CB;background:#fff;font:600 15px "Be Vietnam Pro",sans-serif;color:var(--text);cursor:pointer}
+.chip2 span{color:#9a8a82;font-weight:500}
+.chip2[aria-pressed=true]{background:var(--seal,#C8231E);border-color:var(--seal,#C8231E);color:#fff}
+.chip2[aria-pressed=true] span{color:#ffd9d3}
+.nhom{margin-top:26px}
+.nhom[hidden]{display:none}
+.nhom-dau{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.nhom-ic{flex:none;width:46px;height:46px;border-radius:12px;background:#FFF1EC;color:var(--seal,#C8231E);display:grid;place-items:center;font:700 22px "LXGW WenKai","KaiTi",serif}
+.nhom-dau h3{margin:0;font-size:21px}.nhom-dau h3 small{font-size:14px;color:#9a8a82;font-weight:500}
+.nhom-dau p{margin:0;font-size:14px;color:#6B5B53}
+.luoi2{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.app2{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid #EADFD8;border-radius:18px;padding:18px}
+.dau2{display:flex;gap:12px;align-items:flex-start}
+.dau2 .ic{width:56px;height:56px;border-radius:14px}
+.ten2{flex:1;min-width:0}.ten2 h3{margin:2px 0 2px;font-size:19px;display:flex;justify-content:space-between;align-items:center;gap:8px}.ten2 span{font-size:14px;color:#6B5B53}
+.giam{flex:none;background:#FFF0E0;color:#C2410C;font-weight:800;font-size:13px;border-radius:999px;padding:5px 10px}
+.app2 p{margin:0;font-size:15px;color:#3f322d;flex:1}
+.nut2{display:flex;gap:8px}
+.tai2,.xem2{flex:1;display:inline-flex;gap:6px;align-items:center;justify-content:center;min-height:44px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px}
+.tai2{background:var(--seal,#C8231E);color:#fff}
+.xem2{border:1.5px solid #E3D3CB;color:var(--text);background:#fff}
+.b3{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.b3 li{background:#fff;border:1px solid #EADFD8;border-radius:16px;padding:18px;font-size:15px;color:#4a3b35}
+.b3 span{display:block;font-weight:800;color:var(--seal,#C8231E);font-size:22px}
+.b3 b{display:block;font-size:17px;color:var(--text);margin:4px 0}
+.nhom-hang{display:grid;grid-template-columns:1fr;gap:0 16px}
+@media(min-width:760px){.nhom-hang{grid-template-columns:1fr 1fr}.nhom-hang .luoi2{grid-template-columns:1fr}}
+.nhom-hang .nhom[hidden]{display:none}
+.ten2 h3 span:first-child{font-size:19px;color:var(--text)}
+.ten2 h3 .giam{font-size:13px;color:#C2410C}
