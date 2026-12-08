@@ -224,3 +224,16 @@ footer .kh{font-size:20px;color:var(--seal)}
 @media(max-width:760px){.hai-cot{grid-template-columns:1fr}}
 .tra-nho{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px}
 .tra-nho .o{width:70px;flex:none}.tra-nho .o .han{font-size:44px;color:var(--seal)}
+.tai1{display:flex;flex-direction:column;gap:6px}
+.tai1 a{min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;background:var(--text);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px}
+.tai1 a:focus-visible{outline:3px solid var(--seal);outline-offset:2px}
+.tai1 a svg{width:18px;height:18px}
+.tai1 span{display:flex;align-items:center;justify-content:center;gap:5px;font-size:12.5px;color:var(--muted);text-align:center}
+.tai1 span svg{width:13px;height:13px;flex:none}
+.gia{width:100%;max-width:640px;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14.5px}
+.gia th,.gia td{padding:10px;text-align:left;border-bottom:1px solid var(--line)}
+.gia th{font-size:13px;color:var(--muted);font-weight:600}
+.gia td.cu{color:var(--muted);text-decoration:line-through;white-space:nowrap}
+.gia td.moi{font-weight:800;white-space:nowrap}
+.gia td.pt{color:var(--seal);font-weight:800;white-space:nowrap}
+.gia tr:last-child td{border-bottom:0}
