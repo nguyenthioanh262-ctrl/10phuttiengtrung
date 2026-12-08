@@ -175,7 +175,7 @@ footer .kh{font-size:20px;color:var(--seal)}
 @media(min-width:720px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .app{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px}
 .app .dau-app{display:flex;gap:12px;align-items:center}
-.ic{flex:none;display:inline-grid;place-items:center;width:52px;height:52px;border-radius:14px;color:#fff;font-weight:800;font-size:17px}
+.ic{flex:none;display:inline-grid;object-fit:cover;box-shadow:0 1px 3px rgba(0,0,0,.12);place-items:center;width:52px;height:52px;border-radius:14px;color:#fff;font-weight:800;font-size:17px}
 .ic.to{width:72px;height:72px;border-radius:18px;font-size:24px}
 .app h3{font-size:18px;margin:0}
 .app .phu{font-size:13.5px;color:var(--muted)}
