@@ -237,3 +237,6 @@ footer .kh{font-size:20px;color:var(--seal)}
 .gia td.moi{font-weight:800;white-space:nowrap}
 .gia td.pt{color:var(--seal);font-weight:800;white-space:nowrap}
 .gia tr:last-child td{border-bottom:0}
+
+.anh-app{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;-webkit-overflow-scrolling:touch}
+.anh-app img{flex:none;width:min(62vw,240px);height:auto;border-radius:14px;scroll-snap-align:start;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#fff}
