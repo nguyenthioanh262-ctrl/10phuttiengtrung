@@ -94,4 +94,13 @@ if (o_tim) {
   const dau = nut.find(x => x.dataset.l === h);
   if (dau) dau.click(); else loc();
 }
+/* nút chép mã 10PHUT */
+document.querySelectorAll("[data-copy]").forEach(bt => bt.addEventListener("click", async () => {
+  const t = bt.dataset.copy, cu = bt.textContent; let ok = false;
+  try { await navigator.clipboard.writeText(t); ok = true; } catch (er) {
+    try { const r = document.createRange(); r.selectNodeContents(document.getElementById("ma")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); ok = document.execCommand("copy"); } catch (e2) {}
+  }
+  bt.textContent = ok ? "Đã chép!" : "Giữ mã để chép";
+  setTimeout(() => { bt.textContent = cu; }, 1800);
+}));
 }
