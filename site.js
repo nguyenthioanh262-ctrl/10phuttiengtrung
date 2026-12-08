@@ -94,6 +94,12 @@ if (o_tim) {
   const dau = nut.find(x => x.dataset.l === h);
   if (dau) dau.click(); else loc();
 }
+/* nút nghe câu/chữ trong bài học */
+document.querySelectorAll(".noi").forEach(bt => bt.addEventListener("click", () => {
+  if (!("speechSynthesis" in window)) return;
+  try { speechSynthesis.cancel(); const v = speechSynthesis.getVoices().find(x => /^zh(-|_)?(CN|Hans)?/i.test(x.lang));
+    const u = new SpeechSynthesisUtterance(bt.dataset.noi); u.lang = "zh-CN"; if (v) u.voice = v; u.rate = 0.7; speechSynthesis.speak(u); } catch (e) {}
+}));
 /* lọc nhóm app trang chủ */
 document.querySelectorAll(".chip2").forEach(bt => bt.addEventListener("click", () => {
   document.querySelectorAll(".chip2").forEach(x => x.setAttribute("aria-pressed", x === bt ? "true" : "false"));
