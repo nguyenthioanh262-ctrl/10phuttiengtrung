@@ -339,7 +339,8 @@ body.nen-trang{background:#fff}
 .ds-bai-nm a{display:flex;gap:10px;align-items:center;padding:10px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text);background:var(--paper);font-weight:600}
 .ds-bai-nm span{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--chip);color:var(--seal);font-weight:800;font-size:14px}
 .ds-bai-nm li.dang a{border-color:var(--seal);background:var(--chip)}
-.ds-bai-nm.ngang{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.ds-bai-nm.ngang{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+@media(max-width:600px){.ds-bai-nm.ngang{grid-template-columns:1fr 1fr}.ds-bai-nm.ngang a{padding:8px 10px;font-size:14px}}
 .ds-nm-the{display:grid;gap:14px}
 .the-nm{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--paper);text-decoration:none;color:var(--text)}
 .the-nm:hover{border-color:var(--seal)}
@@ -347,3 +348,5 @@ body.nen-trang{background:#fff}
 .the-nm h3{margin:0 0 4px;font-size:18px}.the-nm p{margin:0;font-size:14px;color:var(--muted)}
 .chuyen{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:26px 0 0}
 @media(max-width:600px){.top .wrap{gap:0}.nav{flex-wrap:nowrap;overflow-x:auto;width:100%;margin:0 -8px;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;font-size:14px;padding:8px 10px;min-height:40px}}
+.b3 li{display:flex;gap:12px;align-items:center}.b3 span{font-size:20px}.b3 b{margin:0}
+.hero2{padding:34px 0 38px}
