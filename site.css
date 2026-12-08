@@ -319,3 +319,6 @@ body.nen-trang{background:#fff}
 .nhom-hang .nhom[hidden]{display:none}
 .ten2 h3 span:first-child{font-size:19px;color:var(--text)}
 .ten2 h3 .giam{font-size:13px;color:#C2410C}
+.tranh{display:block;width:100%;height:auto;border-radius:18px}
+.bv-tranh{margin:0 0 6px}.bv-tranh figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:8px;font-style:italic}
+.the-bv .anh .tranh{border-radius:12px}
