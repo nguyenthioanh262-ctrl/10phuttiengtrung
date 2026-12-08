@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://10phuttiengtrung.com/sitemap.xml

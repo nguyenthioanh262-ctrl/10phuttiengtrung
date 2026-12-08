@@ -1,0 +1,2445 @@
+{
+ "loat": {
+  "doi-net": [
+   "Đổi một nét, đổi cả nghĩa",
+   "Hai chữ chỉ khác nhau một bộ phận mà nghĩa khác hẳn."
+  ],
+  "bo-tam": [
+   "Đặt lên bộ tâm",
+   "Đặt một chữ lên trái tim 心, được một cảm xúc mới."
+  ],
+  "so-do": [
+   "Sơ đồ tư duy",
+   "Tách chữ thành từng phần, mỗi phần là một ý."
+  ],
+  "cau-chuyen": [
+   "Chữ Hán có câu chuyện",
+   "Chữ nào cũng có một chuyện xưa đằng sau."
+  ],
+  "ho-chu": [
+   "Học 1 chữ, đọc thêm 4 chữ",
+   "Biết chữ gốc là đoán được cách đọc của cả họ chữ."
+  ],
+  "giong-nhau": [
+   "Chữ Hán giống nhau",
+   "Những chữ trông y hệt nhau, nhìn kỹ mới thấy khác."
+  ]
+ },
+ "sach": {
+  "nht": {
+   "ten": "Nhớ Hán Tự Thông Qua Chiết Tự Chữ Hán",
+   "tg": "NHT Team · NXB Thanh Niên",
+   "mo": "Học chữ Hán bằng cách tách chữ thành từng bộ phận, đúng kiểu mẹo nhớ trên kênh.",
+   "url": "https://s.shopee.vn/906d0aeAp0",
+   "chu": "字",
+   "mau": "#C3262F"
+  },
+  "sodo": {
+   "ten": "Sơ Đồ Tư Duy 3300 Chữ Hán (Tập 1 + 2)",
+   "tg": "Phạm Dương Châu chủ biên · NXB Hồng Đức",
+   "mo": "Mỗi chữ vẽ thành một sơ đồ: bộ phận nào, nghĩa gì, ghép lại ra sao.",
+   "url": "https://s.shopee.vn/4LKio0wrY6",
+   "chu": "思",
+   "mau": "#2F6FB5"
+  },
+  "luyennho": {
+   "ten": "Luyện Nhớ 3300 Chữ Hán Tập 1",
+   "tg": "Phạm Dương Châu chủ biên · NXB Tri Thức",
+   "mo": "Sách bìa xanh lá, luyện nhớ chữ Hán qua chiết tự và tập viết.",
+   "url": "https://s.shopee.vn/4B145il1nn",
+   "chu": "记",
+   "mau": "#2E8B57",
+   "them": [
+    "Combo Luyện Nhớ 3 quyển",
+    "https://s.shopee.vn/4Ve0xq08rv"
+   ]
+  },
+  "hacknao": {
+   "ten": "Hack Não 3000 Chữ Hán Tập 1",
+   "tg": "Nhóm Tiếng Trung 21 Ngày · NXB Dân Trí",
+   "mo": "Cuốn vàng: học chữ theo họ chữ, biết chữ gốc là đọc được cả họ.",
+   "url": "https://s.shopee.vn/7puMScOyQl",
+   "chu": "脑",
+   "mau": "#C99A06"
+  }
+ },
+ "bai": [
+  {
+   "slug": "no-thu",
+   "loat": "doi-net",
+   "sach": "nht",
+   "nhan": "meo",
+   "chars": [
+    [
+     "怒",
+     "nù",
+     "nộ",
+     "tức giận"
+    ],
+    [
+     "恕",
+     "shù",
+     "thứ",
+     "tha thứ"
+    ]
+   ],
+   "mo": "Chỉ đổi một bàn tay thành cái miệng, tức giận liền thành tha thứ.",
+   "parts": [
+    [
+     "奴",
+     "nô",
+     "người hầu (女 + 又 bàn tay)"
+    ],
+    [
+     "如",
+     "như",
+     "giống như (女 + 口 cái miệng)"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "怒 là 奴 đặt trên 心: trái tim bị sai khiến như người hầu thì nổi giận. Đổi bàn tay 又 trong 奴 thành cái miệng 口, ta được 如 (như). 如 đặt trên 心 thành 恕: đặt lòng mình vào chỗ người khác thì biết tha thứ.",
+   "cau": [
+    "奴心为怒，如心为恕",
+    "nú xīn wéi nù, rú xīn wéi shù",
+    "Tim làm nô là giận, tim như người là tha",
+    "Câu nói dân gian"
+   ],
+   "tu": [
+    [
+     "愤怒",
+     "fènnù",
+     "phẫn nộ",
+     "giận dữ"
+    ],
+    [
+     "宽恕",
+     "kuānshù",
+     "khoan thứ",
+     "bao dung, tha thứ"
+    ]
+   ],
+   "bai": "Đặt mình vào chỗ người khác, cơn giận tự nhẹ đi."
+  },
+  {
+   "slug": "phu-phuc",
+   "loat": "doi-net",
+   "sach": "nht",
+   "nhan": "meo",
+   "chars": [
+    [
+     "富",
+     "fù",
+     "phú",
+     "giàu có"
+    ],
+    [
+     "福",
+     "fú",
+     "phúc",
+     "phúc lành"
+    ]
+   ],
+   "mo": "Cùng một hũ rượu đầy: dưới mái nhà là giàu, bên bàn thờ là phúc.",
+   "parts": [
+    [
+     "宀",
+     "miên",
+     "mái nhà"
+    ],
+    [
+     "礻",
+     "thị",
+     "bàn thờ, việc cúng lễ"
+    ],
+    [
+     "畐",
+     "phúc",
+     "hũ rượu đầy"
+    ]
+   ],
+   "truyen": "富 là hũ đầy 畐 đặt dưới mái nhà 宀: trong nhà đầy đủ là giàu. 福 là hũ đầy 畐 đặt cạnh bàn thờ 礻: biết dâng lên, biết cảm ơn, đó là phúc.",
+   "tu": [
+    [
+     "富有",
+     "fùyǒu",
+     "phú hữu",
+     "giàu có"
+    ],
+    [
+     "幸福",
+     "xìngfú",
+     "hạnh phúc",
+     "hạnh phúc"
+    ]
+   ],
+   "bai": "Giàu là có của, phúc là biết ơn. Có phúc mới giữ được giàu."
+  },
+  {
+   "slug": "mang-vong",
+   "loat": "doi-net",
+   "sach": "nht",
+   "nhan": "meo",
+   "chars": [
+    [
+     "忙",
+     "máng",
+     "mang",
+     "bận rộn"
+    ],
+    [
+     "忘",
+     "wàng",
+     "vong",
+     "quên"
+    ]
+   ],
+   "mo": "Cùng một trái tim: đặt bên cạnh là bận, đặt bên dưới là quên.",
+   "parts": [
+    [
+     "忄",
+     "tâm đứng",
+     "trái tim, viết đứng bên trái"
+    ],
+    [
+     "亡",
+     "vong",
+     "mất đi"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "Trái tim đứng bên cạnh 亡 thành 忙: bận đến mức lòng như mất đi. Trái tim nằm dưới 亡 thành 忘: lòng không còn giữ nữa, tức là quên.",
+   "tu": [
+    [
+     "忙碌",
+     "mánglù",
+     "mang lục",
+     "bận rộn"
+    ],
+    [
+     "忘记",
+     "wàngjì",
+     "vong ký",
+     "quên"
+    ]
+   ],
+   "bai": "Bận đến mấy cũng đừng quên người thương mình."
+  },
+  {
+   "slug": "tham-lam",
+   "loat": "doi-net",
+   "sach": "nht",
+   "nhan": "meo",
+   "chars": [
+    [
+     "贪",
+     "tān",
+     "tham",
+     "tham"
+    ],
+    [
+     "婪",
+     "lán",
+     "lam",
+     "lam, tham lam"
+    ]
+   ],
+   "mo": "Tham lam chỉ cách nghèo đói và cháy rụi đúng một nét.",
+   "parts": [
+    [
+     "今",
+     "kim",
+     "bây giờ"
+    ],
+    [
+     "贝",
+     "bối",
+     "vỏ sò, tiền bạc"
+    ],
+    [
+     "林",
+     "lâm",
+     "rừng"
+    ],
+    [
+     "女",
+     "nữ",
+     "người con gái"
+    ]
+   ],
+   "truyen": "贪 là 今 + 贝: muốn có tiền ngay bây giờ. Đổi 今 thành 分 (chia) thì ra 贫, nghèo. 婪 là 林 + 女; đổi 女 thành 火 (lửa) thì ra 焚, đốt cháy cả rừng.",
+   "ho": [
+    [
+     "贫",
+     "pín",
+     "bần",
+     "nghèo"
+    ],
+    [
+     "焚",
+     "fén",
+     "phần",
+     "đốt cháy"
+    ]
+   ],
+   "cau": [
+    "贪字近贫，婪字近焚",
+    "tān zì jìn pín, lán zì jìn fén",
+    "Tham tự cận bần, lam tự cận phần: chữ tham gần chữ nghèo, chữ lam gần chữ cháy",
+    "Câu nói dân gian"
+   ],
+   "tu": [
+    [
+     "贪婪",
+     "tānlán",
+     "tham lam",
+     "tham lam"
+    ],
+    [
+     "贫穷",
+     "pínqióng",
+     "bần cùng",
+     "nghèo khó"
+    ]
+   ],
+   "bai": "Biết đủ là giàu, tham quá hóa nghèo."
+  },
+  {
+   "slug": "xu",
+   "loat": "doi-net",
+   "sach": "nht",
+   "nhan": "meo",
+   "chars": [
+    [
+     "臭",
+     "chòu",
+     "xú",
+     "hôi"
+    ]
+   ],
+   "mo": "Tự đại thêm một chấm, liền thành hôi thối.",
+   "parts": [
+    [
+     "自",
+     "tự",
+     "tự mình (vốn là cái mũi)"
+    ],
+    [
+     "大",
+     "đại",
+     "to lớn"
+    ],
+    [
+     "丶",
+     "chấm",
+     "một nét chấm"
+    ]
+   ],
+   "truyen": "自大 là tự đại, kiêu ngạo. Thêm một chấm vào chữ 大 thì thành 犬, và 自 + 犬 chính là 臭: hôi. Đó là mẹo nhớ. Thật ra 自 vốn vẽ cái mũi, 犬 là con chó: mũi chó đánh hơi, nên chữ này chỉ mùi.",
+   "tv": [
+    "禽走，臭而知其迹者，犬也。从犬从自",
+    "Thú chạy đi, ngửi mà biết dấu vết của nó là con chó. Chữ gồm 犬 và 自.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "cau": [
+    "自大一点便是臭",
+    "zìdà yì diǎn biàn shì chòu",
+    "Tự đại thêm một chấm là thành hôi",
+    "Câu nói dân gian"
+   ],
+   "tu": [
+    [
+     "臭味",
+     "chòuwèi",
+     "xú vị",
+     "mùi hôi"
+    ]
+   ],
+   "bai": "Bớt tự cao một chút, người sẽ quý mình."
+  },
+  {
+   "slug": "trung-hoan",
+   "loat": "doi-net",
+   "sach": "nht",
+   "nhan": "meo",
+   "chars": [
+    [
+     "忠",
+     "zhōng",
+     "trung",
+     "trung thành"
+    ],
+    [
+     "患",
+     "huàn",
+     "hoạn",
+     "lo lắng, tai họa"
+    ]
+   ],
+   "mo": "Chỉ thêm một cái miệng, trung thành liền thành tai họa.",
+   "parts": [
+    [
+     "中",
+     "trung",
+     "ở giữa"
+    ],
+    [
+     "串",
+     "xuyến",
+     "xâu lại (hai cái miệng)"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "忠 là 中 đặt trên 心: lòng giữ ở chính giữa, một lòng một dạ. Thêm một cái miệng 口 nữa thì 中 thành 串, và 串 trên 心 là 患: lòng bị nhiều lời ra tiếng vào xâu lại, sinh lo lắng, tai họa.",
+   "tu": [
+    [
+     "忠诚",
+     "zhōngchéng",
+     "trung thành",
+     "trung thành"
+    ],
+    [
+     "患难",
+     "huànnàn",
+     "hoạn nạn",
+     "hoạn nạn"
+    ]
+   ],
+   "bai": "Một lòng thì vững. Nghe nhiều lời ra tiếng vào thì sinh lo."
+  },
+  {
+   "slug": "nhan-muon",
+   "loat": "doi-net",
+   "sach": "nht",
+   "nhan": "meo",
+   "chars": [
+    [
+     "闲",
+     "xián",
+     "nhàn",
+     "thong thả"
+    ],
+    [
+     "闷",
+     "mèn",
+     "muộn",
+     "buồn bực"
+    ]
+   ],
+   "mo": "Cùng một cánh cửa: có cây thì nhàn, nhốt trái tim thì buồn.",
+   "parts": [
+    [
+     "门",
+     "môn",
+     "cánh cửa"
+    ],
+    [
+     "木",
+     "mộc",
+     "cái cây"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "Trong cửa 门 có cây 木 là 闲: ngồi dưới bóng cây trong sân nhà, thong thả. Nhốt trái tim 心 trong cửa là 闷: lòng bị giam, buồn bực.",
+   "tv": [
+    "閑，闌也。从門中有木",
+    "闲 là cái chắn cửa: cửa có cây chắn ngang. (Phần 闷 là mẹo nhớ.)",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "休闲",
+     "xiūxián",
+     "hưu nhàn",
+     "thư giãn"
+    ],
+    [
+     "闷闷不乐",
+     "mènmèn bú lè",
+     "muộn muộn bất lạc",
+     "buồn rầu không vui"
+    ]
+   ],
+   "bai": "Đừng giam lòng mình sau cánh cửa đóng, hãy trồng vào đó một cái cây."
+  },
+  {
+   "slug": "thanh-hoang",
+   "loat": "doi-net",
+   "sach": "luyennho",
+   "nhan": "meo",
+   "chars": [
+    [
+     "诚",
+     "chéng",
+     "thành",
+     "thật thà"
+    ],
+    [
+     "谎",
+     "huǎng",
+     "hoang",
+     "nói dối"
+    ]
+   ],
+   "mo": "Cùng là lời nói: nói rồi làm thành là chữ gì, nói rồi bỏ hoang là chữ gì?",
+   "parts": [
+    [
+     "讠",
+     "ngôn",
+     "lời nói"
+    ],
+    [
+     "成",
+     "thành",
+     "làm thành"
+    ],
+    [
+     "荒",
+     "hoang",
+     "bỏ hoang"
+    ]
+   ],
+   "truyen": "Lời nói 讠 đi cùng 成 (làm thành) là 诚: nói được làm được, thật thà. Lời nói 讠 đi cùng 荒 (bỏ hoang) là 谎: hứa rồi bỏ đó, nói dối.",
+   "tu": [
+    [
+     "诚实",
+     "chéngshí",
+     "thành thực",
+     "thật thà"
+    ],
+    [
+     "说谎",
+     "shuōhuǎng",
+     "thuyết hoang",
+     "nói dối"
+    ]
+   ],
+   "bai": "Nói được thì làm được."
+  },
+  {
+   "slug": "niem",
+   "loat": "bo-tam",
+   "sach": "luyennho",
+   "nhan": "meo",
+   "chars": [
+    [
+     "念",
+     "niàn",
+     "niệm",
+     "nhớ, nghĩ tới"
+    ]
+   ],
+   "mo": "Đặt trái tim vào bây giờ, thành chữ gì?",
+   "parts": [
+    [
+     "今",
+     "kim",
+     "bây giờ"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "Không phải hôm qua, cũng không phải ngày mai. 今 (bây giờ) đặt trên 心: trái tim đặt ở hiện tại, nhớ tới ai thì nghĩ tới ngay, đó là 念.",
+   "tu": [
+    [
+     "想念",
+     "xiǎngniàn",
+     "tưởng niệm",
+     "nhớ nhung"
+    ],
+    [
+     "纪念",
+     "jìniàn",
+     "kỷ niệm",
+     "kỷ niệm"
+    ]
+   ],
+   "bai": "Thương ai thì nói ngay bây giờ, đừng để dành đến mai."
+  },
+  {
+   "slug": "chi",
+   "loat": "bo-tam",
+   "sach": "luyennho",
+   "nhan": "meo",
+   "chars": [
+    [
+     "志",
+     "zhì",
+     "chí",
+     "ý chí, chí hướng"
+    ]
+   ],
+   "mo": "Trái tim của người quân tử là chữ gì?",
+   "parts": [
+    [
+     "士",
+     "sĩ",
+     "người có học, kẻ sĩ"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "士 là kẻ sĩ, người có học. 士 đặt trên 心: trái tim của kẻ sĩ là chí hướng. (Chữ xưa phần trên vốn là 之, về sau mới viết thành 士.)",
+   "cau": [
+    "有志者事竟成",
+    "yǒu zhì zhě shì jìng chéng",
+    "Người có chí thì việc ắt thành",
+    "Hậu Hán Thư"
+   ],
+   "tu": [
+    [
+     "志向",
+     "zhìxiàng",
+     "chí hướng",
+     "chí hướng"
+    ],
+    [
+     "意志",
+     "yìzhì",
+     "ý chí",
+     "ý chí"
+    ]
+   ],
+   "bai": "Lòng đã quyết thì đường xa mấy cũng tới."
+  },
+  {
+   "slug": "tuc",
+   "loat": "bo-tam",
+   "sach": "luyennho",
+   "nhan": "tv",
+   "chars": [
+    [
+     "息",
+     "xī",
+     "tức",
+     "hơi thở, nghỉ ngơi"
+    ]
+   ],
+   "mo": "Vì sao chữ hơi thở có cái mũi ở trên?",
+   "parts": [
+    [
+     "自",
+     "tự",
+     "vốn vẽ cái mũi"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "自 vốn vẽ cái mũi. Hơi thở đi từ mũi xuống tới tim, đó là 息. Thở được đều là được nghỉ, nên 息 còn là nghỉ ngơi.",
+   "tv": [
+    "息，喘也。从心从自",
+    "息 là hơi thở. Chữ gồm 心 và 自.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "休息",
+     "xiūxi",
+     "hưu tức",
+     "nghỉ ngơi"
+    ],
+    [
+     "消息",
+     "xiāoxi",
+     "tiêu tức",
+     "tin tức"
+    ]
+   ],
+   "bai": "Mệt thì dừng lại, hít một hơi thật sâu."
+  },
+  {
+   "slug": "y",
+   "loat": "bo-tam",
+   "sach": "luyennho",
+   "nhan": "tv",
+   "chars": [
+    [
+     "意",
+     "yì",
+     "ý",
+     "ý nghĩ, ý muốn"
+    ]
+   ],
+   "mo": "Tiếng nói trong lòng là chữ gì?",
+   "parts": [
+    [
+     "音",
+     "âm",
+     "âm thanh, tiếng"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "音 (tiếng) đặt trên 心 (trái tim): tiếng nói trong lòng là ý. Nghe lời người ta nói, ta đoán được ý trong lòng họ.",
+   "tv": [
+    "意，志也。从心察言而知意也。从心从音",
+    "Ý là điều trong lòng. Nghe lời nói mà biết được ý. Chữ gồm 心 và 音.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "意思",
+     "yìsi",
+     "ý tứ",
+     "ý nghĩa"
+    ],
+    [
+     "注意",
+     "zhùyì",
+     "chú ý",
+     "chú ý"
+    ]
+   ],
+   "bai": "Lắng nghe kỹ, sẽ hiểu được lòng người."
+  },
+  {
+   "slug": "thu",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "meo",
+   "chars": [
+    [
+     "舒",
+     "shū",
+     "thư",
+     "thư thái, dễ chịu"
+    ]
+   ],
+   "mo": "Chữ thư thái giấu hai bí quyết sống.",
+   "parts": [
+    [
+     "舍",
+     "xả",
+     "buông bỏ"
+    ],
+    [
+     "予",
+     "dữ",
+     "cho đi"
+    ]
+   ],
+   "truyen": "舒 có 舍 (xả: buông bỏ) và 予 (dữ: cho đi). Ôm giữ càng nhiều càng mệt; buông được, cho được, lòng mới thư thái.",
+   "tu": [
+    [
+     "舒服",
+     "shūfu",
+     "thư phục",
+     "dễ chịu"
+    ],
+    [
+     "舒适",
+     "shūshì",
+     "thư thích",
+     "thoải mái"
+    ]
+   ],
+   "bai": "Buông được, cho được, mới an."
+  },
+  {
+   "slug": "duyet",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "meo",
+   "chars": [
+    [
+     "悦",
+     "yuè",
+     "duyệt",
+     "vui vẻ"
+    ]
+   ],
+   "mo": "Người vui vẻ thật sự trông như thế nào?",
+   "parts": [
+    [
+     "忄",
+     "tâm đứng",
+     "vui từ trong lòng"
+    ],
+    [
+     "丷",
+     "hai nét",
+     "như đôi mắt cười"
+    ],
+    [
+     "口",
+     "khẩu",
+     "cái miệng cười"
+    ],
+    [
+     "儿",
+     "nhân",
+     "đôi chân bước ra ngoài"
+    ]
+   ],
+   "truyen": "Chữ này có 4 phần. Trái tim 忄 bên trái: vui từ trong lòng. Bên phải, hai nét 丷 như đôi mắt cười, 口 là cái miệng cười, 儿 là đôi chân bước ra gặp mọi người.",
+   "tu": [
+    [
+     "喜悦",
+     "xǐyuè",
+     "hỷ duyệt",
+     "niềm vui"
+    ],
+    [
+     "愉悦",
+     "yúyuè",
+     "du duyệt",
+     "vui sướng"
+    ]
+   ],
+   "bai": "Lòng vui, mắt cười, miệng cười, chân bước ra gặp gỡ mọi người."
+  },
+  {
+   "slug": "dac",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "得",
+     "dé",
+     "đắc",
+     "được, đạt được"
+    ]
+   ],
+   "mo": "Ngồi một chỗ thì có được gì không?",
+   "parts": [
+    [
+     "彳",
+     "xích",
+     "bước chân, con đường"
+    ],
+    [
+     "旦",
+     "phần giữa",
+     "chữ cổ vẽ vỏ sò 贝: tiền bạc, cơ hội"
+    ],
+    [
+     "寸",
+     "thốn",
+     "bàn tay"
+    ]
+   ],
+   "truyen": "Chữ này có 3 phần. 彳 là bước chân trên đường. Phần giữa, chữ cổ vẽ vỏ sò, tức tiền bạc và cơ hội. 寸 là bàn tay. Bước ra đường, gặp cơ hội, đưa tay nắm lấy: đó là 得.",
+   "tv": [
+    "得，行有所得也",
+    "Đi mà có được.",
+    "Thuyết Văn Giải Tự (hình vỏ sò theo chữ giáp cốt, kim văn)"
+   ],
+   "tu": [
+    [
+     "得到",
+     "dédào",
+     "đắc đáo",
+     "đạt được"
+    ],
+    [
+     "舍得",
+     "shěde",
+     "xả đắc",
+     "chịu bỏ ra"
+    ]
+   ],
+   "bai": "Có bước ra, có đưa tay, mới có được."
+  },
+  {
+   "slug": "tu",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "meo",
+   "chars": [
+    [
+     "思",
+     "sī",
+     "tư",
+     "suy nghĩ"
+    ]
+   ],
+   "mo": "Vì sao trong chữ suy nghĩ lại có một thửa ruộng?",
+   "parts": [
+    [
+     "田",
+     "phần trên",
+     "trông như 田 (ruộng), chữ cổ là 囟: thóp đầu, bộ não"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "Phần trên trông như 田 nhưng chữ cổ là 囟 (thóp đầu), tức là bộ não. Bên dưới là 心. Đầu để phân tích, tim để thấu hiểu; dùng cả hai, đó là tư duy.",
+   "tv": [
+    "思，容也。从心囟聲",
+    "Chữ gồm 心, 囟 gợi âm (囟 là thóp đầu).",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "思维",
+     "sīwéi",
+     "tư duy",
+     "tư duy"
+    ],
+    [
+     "思考",
+     "sīkǎo",
+     "tư khảo",
+     "suy nghĩ"
+    ]
+   ],
+   "bai": "Chỉ dùng đầu thì dễ lạnh lùng, chỉ dùng tim thì dễ cảm tính."
+  },
+  {
+   "slug": "hoac",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "meo",
+   "chars": [
+    [
+     "惑",
+     "huò",
+     "hoặc",
+     "nghi hoặc, phân vân"
+    ]
+   ],
+   "mo": "Vì sao có người mãi không quyết được?",
+   "parts": [
+    [
+     "或",
+     "hoặc",
+     "hoặc là"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "Trong lòng 心 toàn chữ 或 (hoặc): hoặc thế này, hoặc thế kia, nên cứ phân vân mãi. Đó là 惑.",
+   "cau": [
+    "四十而不惑",
+    "sì shí ér bú huò",
+    "Bốn mươi tuổi thì không còn nghi hoặc",
+    "Khổng Tử, Luận Ngữ"
+   ],
+   "tu": [
+    [
+     "疑惑",
+     "yíhuò",
+     "nghi hoặc",
+     "nghi ngờ, thắc mắc"
+    ],
+    [
+     "困惑",
+     "kùnhuò",
+     "khốn hoặc",
+     "bối rối"
+    ]
+   ],
+   "bai": "Bớt đi một chữ hoặc, lòng sẽ nhẹ đi một phần."
+  },
+  {
+   "slug": "kieu",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "骄",
+     "jiāo",
+     "kiêu",
+     "kiêu ngạo"
+    ]
+   ],
+   "mo": "Vì sao chữ kiêu ngạo có một con ngựa?",
+   "parts": [
+    [
+     "马",
+     "mã",
+     "con ngựa: thứ bạn đang cưỡi (tiền bạc, địa vị)"
+    ],
+    [
+     "乔",
+     "kiều",
+     "cao"
+    ]
+   ],
+   "truyen": "马 là con ngựa, 乔 là cao. Ngồi trên ngựa cao nên dễ nhìn xuống người khác. Nhưng ngồi càng cao, ngã càng đau.",
+   "tv": [
+    "馬高六尺為驕",
+    "Ngựa cao sáu thước gọi là kiêu.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "骄傲",
+     "jiāo'ào",
+     "kiêu ngạo",
+     "vừa là kiêu ngạo, vừa là tự hào"
+    ]
+   ],
+   "bai": "Ngồi càng cao, càng nên nhìn người bằng ánh mắt hiền."
+  },
+  {
+   "slug": "nang",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "能",
+     "néng",
+     "năng",
+     "năng lực, có thể"
+    ]
+   ],
+   "mo": "Vì sao chữ năng lực lại là một con gấu?",
+   "parts": [
+    [
+     "厶",
+     "phần trên trái",
+     "cái đầu: biết suy nghĩ"
+    ],
+    [
+     "月",
+     "thân",
+     "trông như 月: vững chắc bên trong"
+    ],
+    [
+     "匕",
+     "bên phải",
+     "chân có móng vuốt: sức mạnh"
+    ]
+   ],
+   "truyen": "Chữ cổ của 能 vẽ một con gấu: đầu, thân và chân có móng. Về sau thêm 4 chấm thành 熊 mới là con gấu, còn 能 giữ nghĩa năng lực.",
+   "tv": [
+    "能獸堅中，故稱賢能",
+    "Gấu rắn chắc bên trong, nên người tài gọi là hiền năng.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "能力",
+     "nénglì",
+     "năng lực",
+     "năng lực"
+    ],
+    [
+     "熊",
+     "xióng",
+     "hùng",
+     "con gấu"
+    ]
+   ],
+   "bai": "Đầu biết nghĩ, thân vững chãi, tay chân làm được việc: đó là năng lực."
+  },
+  {
+   "slug": "lo",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "路",
+     "lù",
+     "lộ",
+     "con đường"
+    ]
+   ],
+   "mo": "Vì sao trong chữ con đường lại có chữ mỗi người?",
+   "parts": [
+    [
+     "𧾷",
+     "túc",
+     "bàn chân: đường phải tự mình bước"
+    ],
+    [
+     "各",
+     "các",
+     "mỗi người, mỗi hướng"
+    ]
+   ],
+   "truyen": "Bên trái là bàn chân 足, bên phải là 各 (mỗi người). Đôi chân của bạn đi con đường của bạn.",
+   "tv": [
+    "言道路人各有適也",
+    "Nói về đường đi: mỗi người đều có nơi mình đến.",
+    "Đoàn Ngọc Tài chú Thuyết Văn"
+   ],
+   "tu": [
+    [
+     "一路平安",
+     "yílù píng'ān",
+     "nhất lộ bình an",
+     "thượng lộ bình an"
+    ],
+    [
+     "道路",
+     "dàolù",
+     "đạo lộ",
+     "đường sá"
+    ]
+   ],
+   "bai": "Đi con đường của mình, đừng so với ai."
+  },
+  {
+   "slug": "vong",
+   "loat": "so-do",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "望",
+     "wàng",
+     "vọng",
+     "trông ngóng, hy vọng"
+    ]
+   ],
+   "mo": "Vì sao hy vọng là đứng ngóng mặt trăng?",
+   "parts": [
+    [
+     "亡",
+     "vong",
+     "người đi xa"
+    ],
+    [
+     "月",
+     "nguyệt",
+     "mặt trăng"
+    ],
+    [
+     "王",
+     "phần dưới",
+     "trông như 王, chữ cổ vẽ người đứng trên mặt đất"
+    ]
+   ],
+   "truyen": "Có người đi xa 亡, người ở nhà đứng dưới trăng 月 ngóng họ trở về. Còn ngóng trông là còn hy vọng.",
+   "tv": [
+    "望，出亡在外，望其還也",
+    "Có người đi xa, ngóng mong họ trở về.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "希望",
+     "xīwàng",
+     "hy vọng",
+     "hy vọng"
+    ],
+    [
+     "看望",
+     "kànwàng",
+     "khán vọng",
+     "thăm hỏi"
+    ]
+   ],
+   "bai": "Còn ngóng trông là còn hy vọng."
+  },
+  {
+   "slug": "sau",
+   "loat": "cau-chuyen",
+   "sach": "sodo",
+   "nhan": "meo",
+   "chars": [
+    [
+     "愁",
+     "chóu",
+     "sầu",
+     "buồn"
+    ]
+   ],
+   "mo": "Đặt mùa thu lên trái tim, liền thành nỗi sầu.",
+   "parts": [
+    [
+     "秋",
+     "thu",
+     "mùa thu"
+    ],
+    [
+     "心",
+     "tâm",
+     "trái tim"
+    ]
+   ],
+   "truyen": "秋 (mùa thu) đặt trên 心 (trái tim). Lá rụng, trời se lạnh, người đi xa nhớ nhà: lòng mang mùa thu là sầu.",
+   "cau": [
+    "何处合成愁？离人心上秋",
+    "Hà xứ hợp thành sầu? Ly nhân tâm thượng thu.",
+    "Ở đâu ghép thành chữ sầu? Mùa thu trên trái tim người xa xứ.",
+    "Ngô Văn Anh, đời Tống"
+   ],
+   "tu": [
+    [
+     "忧愁",
+     "yōuchóu",
+     "ưu sầu",
+     "buồn rầu"
+    ]
+   ],
+   "bai": "Thu qua rồi xuân sẽ đến, lòng buồn rồi cũng sẽ nhẹ."
+  },
+  {
+   "slug": "mai-mai",
+   "loat": "cau-chuyen",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "买",
+     "mǎi",
+     "mãi",
+     "mua"
+    ],
+    [
+     "卖",
+     "mài",
+     "mại",
+     "bán"
+    ]
+   ],
+   "mo": "Chữ bán chỉ là chữ mua thêm một phần trên đầu.",
+   "parts": [
+    [
+     "网",
+     "võng",
+     "cái lưới (trong chữ xưa 買)"
+    ],
+    [
+     "贝",
+     "bối",
+     "vỏ sò, tức tiền"
+    ],
+    [
+     "出",
+     "xuất",
+     "đem ra (trong chữ xưa 賣)"
+    ]
+   ],
+   "truyen": "Chữ xưa của 买 vẽ cái lưới chụp lấy vỏ sò, tức là chụp lấy tiền. 卖 là chữ mua thêm phần trên nghĩa là đem ra: mua vào rồi đem ra, thành bán.",
+   "tv": [
+    "買，市也。从网貝 · 賣，出物貨也",
+    "Mua là đi chợ, gồm lưới và vỏ sò. Bán là đem hàng hóa ra.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "买卖",
+     "mǎimai",
+     "mãi mại",
+     "mua bán, việc làm ăn"
+    ],
+    [
+     "购买",
+     "gòumǎi",
+     "cấu mãi",
+     "mua sắm"
+    ]
+   ],
+   "bai": "Muốn đem ra, trước hết phải bỏ vào: mua hàng, mua kiến thức, mua kinh nghiệm."
+  },
+  {
+   "slug": "thoi-gian",
+   "loat": "cau-chuyen",
+   "sach": "sodo",
+   "nhan": "meo",
+   "chars": [
+    [
+     "时",
+     "shí",
+     "thời",
+     "giờ, lúc"
+    ],
+    [
+     "间",
+     "jiān",
+     "gian",
+     "khoảng giữa"
+    ]
+   ],
+   "mo": "Thời gian là ánh trăng lọt qua khe cửa.",
+   "parts": [
+    [
+     "日",
+     "nhật",
+     "mặt trời"
+    ],
+    [
+     "寸",
+     "thốn",
+     "tấc (đơn vị đo)"
+    ],
+    [
+     "门",
+     "môn",
+     "cánh cửa"
+    ],
+    [
+     "月",
+     "nguyệt",
+     "mặt trăng (trong chữ xưa 閒)"
+    ]
+   ],
+   "truyen": "时 có mặt trời 日 và 寸 (tấc): người xưa đo thời gian bằng bóng nắng, nắng dịch một tấc là qua một lúc. 间 là cánh cửa có mặt trời; chữ xưa 閒 viết bằng mặt trăng: cửa hé ra, ánh trăng lọt vào khe.",
+   "tv": [
+    "門開而月入",
+    "Cửa hé mở thì ánh trăng lọt vào.",
+    "Đoàn Ngọc Tài chú Thuyết Văn (chữ 閒)"
+   ],
+   "cau": [
+    "一寸光阴一寸金",
+    "yí cùn guāngyīn yí cùn jīn",
+    "Một tấc thời gian là một tấc vàng",
+    "Tục ngữ"
+   ],
+   "tu": [
+    [
+     "时间",
+     "shíjiān",
+     "thời gian",
+     "thời gian"
+    ],
+    [
+     "房间",
+     "fángjiān",
+     "phòng gian",
+     "căn phòng"
+    ]
+   ],
+   "bai": "Vàng không mua lại được thời gian."
+  },
+  {
+   "slug": "quan-doc",
+   "loat": "cau-chuyen",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "群",
+     "qún",
+     "quần",
+     "bầy đàn"
+    ],
+    [
+     "独",
+     "dú",
+     "độc",
+     "một mình"
+    ]
+   ],
+   "mo": "Vì sao cừu thì thành bầy, còn chó thì thành cô độc?",
+   "parts": [
+    [
+     "羊",
+     "dương",
+     "con cừu"
+    ],
+    [
+     "犭",
+     "khuyển",
+     "con chó"
+    ],
+    [
+     "君",
+     "quân",
+     "gợi âm cho 群"
+    ]
+   ],
+   "truyen": "群 có 羊 (con cừu): cừu gặp nhau thì đi chung thành bầy. 独 có bộ khuyển 犭 (con chó): chó gặp nhau hay giành nhau, nên thường đi lẻ một mình.",
+   "tv": [
+    "羊為群，犬為獨",
+    "Cừu thì thành bầy, chó thì thành lẻ loi.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "孤独",
+     "gūdú",
+     "cô độc",
+     "cô đơn"
+    ],
+    [
+     "群众",
+     "qúnzhòng",
+     "quần chúng",
+     "quần chúng"
+    ]
+   ],
+   "bai": "Muốn có người đồng hành, hãy bớt tranh nhau một chút."
+  },
+  {
+   "slug": "dot",
+   "loat": "cau-chuyen",
+   "sach": "sodo",
+   "nhan": "tv",
+   "chars": [
+    [
+     "突",
+     "tū",
+     "đột",
+     "bất ngờ, đột nhiên"
+    ]
+   ],
+   "mo": "Vì sao đột nhiên là con chó chui ra khỏi hang?",
+   "parts": [
+    [
+     "穴",
+     "huyệt",
+     "cái hang"
+    ],
+    [
+     "犬",
+     "khuyển",
+     "con chó"
+    ]
+   ],
+   "truyen": "穴 là cái hang tối, không nhìn thấy bên trong. 犬 là con chó. Đang yên đang lành, một con chó phóng ra từ hang tối: đó là đột nhiên.",
+   "tv": [
+    "突，犬从穴中暫出也",
+    "Chó từ trong hang bất ngờ lao ra.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "突然",
+     "tūrán",
+     "đột nhiên",
+     "đột nhiên"
+    ],
+    [
+     "突出",
+     "tūchū",
+     "đột xuất",
+     "nổi bật"
+    ]
+   ],
+   "bai": "Chuyện bất ngờ thường đến từ chỗ ta không nhìn thấy."
+  },
+  {
+   "slug": "chu",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "tv",
+   "chars": [
+    [
+     "主",
+     "zhǔ",
+     "chủ",
+     "chủ, ngọn lửa đèn"
+    ]
+   ],
+   "mo": "4 chữ khác nhau mà đọc y hệt nhau: zhù.",
+   "ho": [
+    [
+     "住",
+     "zhù",
+     "trú",
+     "ở"
+    ],
+    [
+     "注",
+     "zhù",
+     "chú",
+     "rót, chú ý"
+    ],
+    [
+     "柱",
+     "zhù",
+     "trụ",
+     "cây cột"
+    ],
+    [
+     "驻",
+     "zhù",
+     "trú",
+     "đóng ở"
+    ]
+   ],
+   "truyen": "主 vốn vẽ cây đèn, dấu chấm trên đầu là ngọn lửa. Thêm bộ vào bên trái, 主 cho cách đọc zhù, bộ thêm vào cho nghĩa: người 亻 thì ở, nước 氵 thì rót, cây 木 thì cột, ngựa 马 thì đóng lại.",
+   "tv": [
+    "主，鐙中火主也",
+    "主 là ngọn lửa trong cây đèn.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "主人",
+     "zhǔrén",
+     "chủ nhân",
+     "chủ nhà"
+    ],
+    [
+     "注意",
+     "zhùyì",
+     "chú ý",
+     "chú ý"
+    ]
+   ],
+   "bai": "Thấy 主 là đoán được cách đọc."
+  },
+  {
+   "slug": "truc",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "直",
+     "zhí",
+     "trực",
+     "thẳng"
+    ]
+   ],
+   "mo": "Học 1 chữ 直, đọc thêm được 4 chữ.",
+   "ho": [
+    [
+     "值",
+     "zhí",
+     "trị",
+     "giá trị"
+    ],
+    [
+     "植",
+     "zhí",
+     "thực",
+     "trồng cây"
+    ],
+    [
+     "置",
+     "zhì",
+     "trí",
+     "đặt để"
+    ],
+    [
+     "殖",
+     "zhí",
+     "thực",
+     "sinh sôi"
+    ]
+   ],
+   "truyen": "直 là thẳng. Thêm người 亻 thành 值 (giá trị), thêm cây 木 thành 植 (trồng), thêm lưới 罒 thành 置 (đặt), thêm 歹 thành 殖 (sinh sôi). Cả họ đều đọc gần zhí.",
+   "tu": [
+    [
+     "一直",
+     "yìzhí",
+     "nhất trực",
+     "luôn luôn, thẳng một mạch"
+    ],
+    [
+     "价值",
+     "jiàzhí",
+     "giá trị",
+     "giá trị"
+    ]
+   ],
+   "bai": "Học chữ Hán theo họ, thấy chữ gốc là đoán được cách đọc."
+  },
+  {
+   "slug": "ho",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "胡",
+     "hú",
+     "hồ",
+     "râu, bừa bãi"
+    ]
+   ],
+   "mo": "Hồ nước, hồ đồ, hồ điệp, hồ lô: 4 chữ Hán này người Việt đọc được ngay.",
+   "ho": [
+    [
+     "湖",
+     "hú",
+     "hồ",
+     "hồ nước"
+    ],
+    [
+     "糊",
+     "hú",
+     "hồ",
+     "hồ dán, hồ đồ"
+    ],
+    [
+     "蝴",
+     "hú",
+     "hồ",
+     "hồ điệp (蝴蝶 con bướm)"
+    ],
+    [
+     "葫",
+     "hú",
+     "hồ",
+     "hồ lô (葫芦 quả bầu)"
+    ]
+   ],
+   "truyen": "Bên phải là 胡 cho cách đọc, bên trái cho nghĩa: nước 氵 là hồ nước, gạo 米 là hồ dán, côn trùng 虫 là con bướm, cỏ 艹 là quả bầu. Tiếng Việt cũng đọc cả 5 chữ là hồ.",
+   "tu": [
+    [
+     "湖水",
+     "húshuǐ",
+     "hồ thủy",
+     "nước hồ"
+    ],
+    [
+     "蝴蝶",
+     "húdié",
+     "hồ điệp",
+     "con bướm"
+    ]
+   ],
+   "bai": "Bên phải cho cách đọc, bên trái cho nghĩa."
+  },
+  {
+   "slug": "lenh",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "令",
+     "lìng",
+     "lệnh",
+     "mệnh lệnh"
+    ]
+   ],
+   "mo": "Trời trở lạnh: học 1 chữ 令, đọc thêm 4 chữ.",
+   "ho": [
+    [
+     "冷",
+     "lěng",
+     "lãnh",
+     "lạnh"
+    ],
+    [
+     "铃",
+     "líng",
+     "linh",
+     "cái chuông"
+    ],
+    [
+     "领",
+     "lǐng",
+     "lĩnh",
+     "cổ áo, dẫn dắt"
+    ],
+    [
+     "零",
+     "líng",
+     "linh",
+     "số không"
+    ]
+   ],
+   "truyen": "Phần 令 nằm bên trái, bên phải hay bên dưới đều cho cách đọc, chỉ khác thanh điệu. Băng 冫 thì lạnh, kim loại 钅 thì cái chuông, đầu 页 thì cổ áo, mưa 雨 thì số không.",
+   "tu": [
+    [
+     "冷静",
+     "lěngjìng",
+     "lãnh tĩnh",
+     "bình tĩnh"
+    ],
+    [
+     "零钱",
+     "língqián",
+     "linh tiền",
+     "tiền lẻ"
+    ]
+   ],
+   "bai": "Nhìn phần chung là đoán ra cách đọc."
+  },
+  {
+   "slug": "thai",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "tv",
+   "chars": [
+    [
+     "采",
+     "cǎi",
+     "thái",
+     "hái"
+    ]
+   ],
+   "mo": "Bàn tay trên cây là 采, thêm cỏ, thêm màu, thêm mắt, thêm chân được chữ gì?",
+   "ho": [
+    [
+     "菜",
+     "cài",
+     "thái",
+     "rau, món ăn"
+    ],
+    [
+     "彩",
+     "cǎi",
+     "thái",
+     "màu sắc"
+    ],
+    [
+     "睬",
+     "cǎi",
+     "thải",
+     "để ý"
+    ],
+    [
+     "踩",
+     "cǎi",
+     "thải",
+     "giẫm"
+    ]
+   ],
+   "truyen": "采 là bàn tay 爫 đặt trên cây 木: hái. Phần 采 cho cách đọc, bộ thêm vào cho nghĩa: cỏ 艹 là rau, nét lông 彡 là màu sắc, mắt 目 là để ý, chân 𧾷 là giẫm.",
+   "tv": [
+    "采，捋取也。从木从爪",
+    "采 là hái, gồm cây và móng tay.",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "蔬菜",
+     "shūcài",
+     "sơ thái",
+     "rau củ"
+    ],
+    [
+     "精彩",
+     "jīngcǎi",
+     "tinh thái",
+     "đặc sắc"
+    ]
+   ],
+   "bai": "Phần chung cho cách đọc, bộ thêm vào cho nghĩa."
+  },
+  {
+   "slug": "truong",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "长",
+     "zhǎng",
+     "trưởng",
+     "lớn lên (đọc cháng là dài, Hán Việt trường)"
+    ]
+   ],
+   "mo": "Người Việt đọc 紧张 là khẩn trương, người Trung lại hiểu là căng thẳng.",
+   "ho": [
+    [
+     "张",
+     "zhāng",
+     "trương",
+     "căng ra"
+    ],
+    [
+     "帐",
+     "zhàng",
+     "trướng",
+     "cái màn"
+    ],
+    [
+     "账",
+     "zhàng",
+     "trướng",
+     "sổ sách"
+    ],
+    [
+     "涨",
+     "zhǎng",
+     "trướng",
+     "nước dâng"
+    ]
+   ],
+   "truyen": "Phần 长 cho cách đọc, bộ thêm vào cho nghĩa: cây cung 弓 thì căng ra, khăn 巾 thì cái màn, tiền 贝 thì sổ sách, nước 氵 thì nước dâng.",
+   "tu": [
+    [
+     "紧张",
+     "jǐnzhāng",
+     "khẩn trương",
+     "căng thẳng, hồi hộp"
+    ],
+    [
+     "涨价",
+     "zhǎngjià",
+     "trướng giá",
+     "tăng giá"
+    ]
+   ],
+   "bai": "Cùng âm Hán Việt nhưng nghĩa tiếng Trung có khi khác hẳn."
+  },
+  {
+   "slug": "kieu-ho",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "乔",
+     "qiáo",
+     "kiều",
+     "cao"
+    ]
+   ],
+   "mo": "Việt kiều, yêu kiều, kiêu ngạo đều mượn chung một chữ 乔.",
+   "ho": [
+    [
+     "桥",
+     "qiáo",
+     "kiều",
+     "cây cầu"
+    ],
+    [
+     "侨",
+     "qiáo",
+     "kiều",
+     "kiều bào"
+    ],
+    [
+     "娇",
+     "jiāo",
+     "kiều",
+     "yêu kiều"
+    ],
+    [
+     "骄",
+     "jiāo",
+     "kiêu",
+     "kiêu ngạo"
+    ]
+   ],
+   "truyen": "乔 là cao. Cây 木 bắc cao là cây cầu, người 亻 ở xa là kiều bào, con gái 女 là yêu kiều, ngựa 马 cao là kiêu.",
+   "tu": [
+    [
+     "桥梁",
+     "qiáoliáng",
+     "kiều lương",
+     "cầu cống"
+    ],
+    [
+     "华侨",
+     "huáqiáo",
+     "Hoa kiều",
+     "Hoa kiều"
+    ]
+   ],
+   "bai": "骄傲 vừa là kiêu ngạo vừa là tự hào, khác nhau ở cách mình đứng trước người khác."
+  },
+  {
+   "slug": "co",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "古",
+     "gǔ",
+     "cổ",
+     "xưa"
+    ]
+   ],
+   "mo": "Cô nương, cố sự, kiên cố, khổ qua đều mượn âm một chữ 古.",
+   "ho": [
+    [
+     "姑",
+     "gū",
+     "cô",
+     "cô (cô gái, cô ruột)"
+    ],
+    [
+     "故",
+     "gù",
+     "cố",
+     "cũ, chuyện cũ"
+    ],
+    [
+     "固",
+     "gù",
+     "cố",
+     "bền chắc"
+    ],
+    [
+     "苦",
+     "kǔ",
+     "khổ",
+     "đắng, cực khổ"
+    ]
+   ],
+   "truyen": "Phần 古 cho cách đọc: con gái 女 là cô, 攵 bên cạnh là chuyện cũ, khung 囗 bao quanh là bền chắc, cỏ 艹 trên đầu là đắng.",
+   "tu": [
+    [
+     "故事",
+     "gùshi",
+     "cố sự",
+     "câu chuyện"
+    ],
+    [
+     "苦瓜",
+     "kǔguā",
+     "khổ qua",
+     "mướp đắng"
+    ]
+   ],
+   "bai": "Món khổ qua quen thuộc chính là 苦瓜, quả đắng."
+  },
+  {
+   "slug": "giao",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "交",
+     "jiāo",
+     "giao",
+     "giao nhau, kết bạn"
+    ]
+   ],
+   "mo": "Món sủi cảo 饺子 giấu chữ 交 bên trong.",
+   "ho": [
+    [
+     "郊",
+     "jiāo",
+     "giao",
+     "ngoại ô"
+    ],
+    [
+     "胶",
+     "jiāo",
+     "giao",
+     "keo dán"
+    ],
+    [
+     "饺",
+     "jiǎo",
+     "giảo",
+     "sủi cảo"
+    ],
+    [
+     "较",
+     "jiào",
+     "giảo",
+     "so sánh"
+    ]
+   ],
+   "truyen": "交 vẽ người bắt chéo hai chân: gặp nhau, đan vào nhau. Phần 交 cho cách đọc, bộ thêm vào cho nghĩa: ấp 阝 là ngoại ô, thịt 月 là keo, ăn 饣 là sủi cảo, xe 车 là so sánh.",
+   "tu": [
+    [
+     "交朋友",
+     "jiāo péngyou",
+     "giao bằng hữu",
+     "kết bạn"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "giảo tử",
+     "sủi cảo"
+    ]
+   ],
+   "bai": "Gặp nhau, đan vào nhau, rồi thành bạn."
+  },
+  {
+   "slug": "phuong",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "方",
+     "fāng",
+     "phương",
+     "phương hướng, vuông"
+    ]
+   ],
+   "mo": "Căn phòng, phòng ngừa, phóng ra, phỏng vấn đều có chữ 方.",
+   "ho": [
+    [
+     "房",
+     "fáng",
+     "phòng",
+     "căn phòng"
+    ],
+    [
+     "防",
+     "fáng",
+     "phòng",
+     "phòng ngừa"
+    ],
+    [
+     "放",
+     "fàng",
+     "phóng",
+     "thả, đặt"
+    ],
+    [
+     "访",
+     "fǎng",
+     "phỏng",
+     "thăm hỏi"
+    ]
+   ],
+   "truyen": "Phần 方 cho cách đọc fang, bộ thêm vào cho nghĩa: cánh cửa 户 là căn phòng, bờ đất 阝 là đê phòng, 攵 là thả ra, lời nói 讠 là thăm hỏi. Tiếng Việt cũng đọc gần: phòng, phòng, phóng, phỏng.",
+   "tu": [
+    [
+     "房间",
+     "fángjiān",
+     "phòng gian",
+     "căn phòng"
+    ],
+    [
+     "访问",
+     "fǎngwèn",
+     "phỏng vấn",
+     "thăm hỏi, phỏng vấn"
+    ]
+   ],
+   "bai": "Thấy 方 là đoán được âm fang."
+  },
+  {
+   "slug": "duong",
+   "loat": "ho-chu",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "羊",
+     "yáng",
+     "dương",
+     "con cừu, con dê"
+    ]
+   ],
+   "mo": "Đại dương, kiểu dạng, nuôi dưỡng, khí ô-xy đều mượn âm chữ 羊.",
+   "ho": [
+    [
+     "洋",
+     "yáng",
+     "dương",
+     "biển lớn"
+    ],
+    [
+     "样",
+     "yàng",
+     "dạng",
+     "kiểu dáng"
+    ],
+    [
+     "养",
+     "yǎng",
+     "dưỡng",
+     "nuôi"
+    ],
+    [
+     "氧",
+     "yǎng",
+     "dưỡng",
+     "khí ô-xy"
+    ]
+   ],
+   "truyen": "Phần 羊 cho cách đọc yang: nước 氵 là đại dương, cây 木 là kiểu dáng, 羊 ở trên của 养 là nuôi (nuôi cừu), hơi 气 là khí ô-xy.",
+   "tu": [
+    [
+     "海洋",
+     "hǎiyáng",
+     "hải dương",
+     "biển cả"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "nhất dạng",
+     "giống nhau"
+    ]
+   ],
+   "bai": "Thấy 羊 là đoán được âm yang."
+  },
+  {
+   "slug": "mien-tho",
+   "loat": "giong-nhau",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "免",
+     "miǎn",
+     "miễn",
+     "miễn, khỏi"
+    ],
+    [
+     "兔",
+     "tù",
+     "thố",
+     "con thỏ"
+    ]
+   ],
+   "mo": "Con thỏ mất cái đuôi thì thành chữ gì?",
+   "parts": [
+    [
+     "兔",
+     "thố",
+     "con thỏ, có một chấm là cái đuôi"
+    ],
+    [
+     "丶",
+     "chấm",
+     "cái đuôi"
+    ]
+   ],
+   "truyen": "兔 là con thỏ, nét chấm ở dưới là cái đuôi. Bỏ nét chấm đó đi thì thành 免: miễn. Một chấm nhỏ đổi cả nghĩa.",
+   "tu": [
+    [
+     "免费",
+     "miǎnfèi",
+     "miễn phí",
+     "miễn phí"
+    ],
+    [
+     "兔子",
+     "tùzi",
+     "thố tử",
+     "con thỏ"
+    ]
+   ],
+   "bai": "Viết chữ Hán đừng bỏ sót nét nào."
+  },
+  {
+   "slug": "vi-mat-ban",
+   "loat": "giong-nhau",
+   "sach": "hacknao",
+   "nhan": "tv",
+   "chars": [
+    [
+     "本",
+     "běn",
+     "bản",
+     "gốc"
+    ],
+    [
+     "末",
+     "mò",
+     "mạt",
+     "ngọn, cuối"
+    ],
+    [
+     "未",
+     "wèi",
+     "vị",
+     "chưa, chi Mùi"
+    ]
+   ],
+   "mo": "Nét trên ngắn hay dài? Viết nhầm là đổi cả nghĩa.",
+   "parts": [
+    [
+     "木",
+     "mộc",
+     "cái cây"
+    ],
+    [
+     "一",
+     "nét ngang",
+     "đánh dấu chỗ gốc hoặc ngọn"
+    ]
+   ],
+   "truyen": "Cả ba chữ đều từ cây 木. Vạch ở dưới gốc là 本 (gốc). Vạch dài ở ngọn là 末 (ngọn, cuối). Nét trên ngắn hơn nét dưới là 未 (chưa), cũng là chi Mùi: Tết 2027 là năm Đinh Mùi 丁未.",
+   "tv": [
+    "木下曰本 · 木上曰末",
+    "Dưới cây gọi là bản (gốc), trên cây gọi là mạt (ngọn).",
+    "Thuyết Văn Giải Tự"
+   ],
+   "tu": [
+    [
+     "本来",
+     "běnlái",
+     "bản lai",
+     "vốn dĩ"
+    ],
+    [
+     "周末",
+     "zhōumò",
+     "chu mạt",
+     "cuối tuần"
+    ],
+    [
+     "未来",
+     "wèilái",
+     "vị lai",
+     "tương lai"
+    ]
+   ],
+   "bai": "末 nét trên dài, 未 nét trên ngắn."
+  },
+  {
+   "slug": "hat-khat",
+   "loat": "giong-nhau",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "喝",
+     "hē",
+     "hát",
+     "uống"
+    ],
+    [
+     "渴",
+     "kě",
+     "khát",
+     "khát"
+    ]
+   ],
+   "mo": "Có miệng thì uống, có nước sao lại khát?",
+   "parts": [
+    [
+     "口",
+     "khẩu",
+     "cái miệng"
+    ],
+    [
+     "氵",
+     "thủy",
+     "nước"
+    ],
+    [
+     "曷",
+     "hạt",
+     "phần chung bên phải"
+    ]
+   ],
+   "truyen": "喝 có cái miệng 口: uống. 渴 có bộ thủy 氵, nghĩa gốc là nước cạn: trong người cạn nước thì khát.",
+   "tu": [
+    [
+     "喝水",
+     "hē shuǐ",
+     "hát thủy",
+     "uống nước"
+    ],
+    [
+     "口渴",
+     "kǒukě",
+     "khẩu khát",
+     "khát nước"
+    ]
+   ],
+   "bai": "Đừng đợi khát mới uống."
+  },
+  {
+   "slug": "viet-nhat",
+   "loat": "giong-nhau",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "日",
+     "rì",
+     "nhật",
+     "mặt trời, ngày"
+    ],
+    [
+     "曰",
+     "yuē",
+     "viết",
+     "nói rằng"
+    ]
+   ],
+   "mo": "Hai chữ giống nhau như đúc: chữ nào là mặt trời?",
+   "parts": [
+    [
+     "日",
+     "nhật",
+     "cao gầy: mặt trời"
+    ],
+    [
+     "曰",
+     "viết",
+     "thấp bè: cái miệng đang nói"
+    ]
+   ],
+   "truyen": "日 cao gầy là mặt trời. 曰 thấp và bè ngang, nét giữa không chạm bên phải, như cái miệng đang mở ra nói.",
+   "tu": [
+    [
+     "生日",
+     "shēngrì",
+     "sinh nhật",
+     "sinh nhật"
+    ],
+    [
+     "子曰",
+     "zǐ yuē",
+     "tử viết",
+     "Khổng Tử nói rằng"
+    ]
+   ],
+   "bai": "Cao gầy là mặt trời, thấp bè là lời nói."
+  },
+  {
+   "slug": "ta-huu",
+   "loat": "giong-nhau",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "左",
+     "zuǒ",
+     "tả",
+     "bên trái"
+    ],
+    [
+     "右",
+     "yòu",
+     "hữu",
+     "bên phải"
+    ]
+   ],
+   "mo": "Trái có cái thước, phải có cái miệng: vì sao?",
+   "parts": [
+    [
+     "𠂇",
+     "bàn tay",
+     "phần trên, vẽ bàn tay"
+    ],
+    [
+     "工",
+     "công",
+     "thước thợ"
+    ],
+    [
+     "口",
+     "khẩu",
+     "cái miệng"
+    ]
+   ],
+   "truyen": "左 là bàn tay trái cầm thước thợ 工. 右 là bàn tay phải đưa thức ăn lên miệng 口. Chữ xưa vẽ hai bàn tay giúp nhau làm việc.",
+   "tu": [
+    [
+     "左右",
+     "zuǒyòu",
+     "tả hữu",
+     "trái phải, khoảng chừng"
+    ],
+    [
+     "左边",
+     "zuǒbian",
+     "tả biên",
+     "bên trái"
+    ]
+   ],
+   "bai": "Tay trái cầm thước, tay phải đưa lên miệng."
+  },
+  {
+   "slug": "bach",
+   "loat": "giong-nhau",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "白",
+     "bái",
+     "bạch",
+     "trắng"
+    ],
+    [
+     "百",
+     "bǎi",
+     "bách",
+     "một trăm"
+    ]
+   ],
+   "mo": "Vì sao một trăm 百 lại có chữ trắng 白 ở trong?",
+   "parts": [
+    [
+     "一",
+     "nhất",
+     "một"
+    ],
+    [
+     "白",
+     "bạch",
+     "trắng, cho cách đọc"
+    ]
+   ],
+   "truyen": "百 = 一 + 白: chữ 白 cho cách đọc bai. Mẹo nhớ 白: mặt trời 日 thêm một tia sáng là trắng.",
+   "tu": [
+    [
+     "老百姓",
+     "lǎobǎixìng",
+     "lão bách tính",
+     "người dân"
+    ],
+    [
+     "明白",
+     "míngbai",
+     "minh bạch",
+     "hiểu rõ"
+    ]
+   ],
+   "bai": "Thấy 白 trong chữ là đoán được âm bai."
+  },
+  {
+   "slug": "ca-tap",
+   "loat": "giong-nhau",
+   "sach": "hacknao",
+   "nhan": "meo",
+   "chars": [
+    [
+     "卡",
+     "kǎ",
+     "ca",
+     "cái thẻ (đọc qiǎ là kẹt, Hán Việt tạp)"
+    ]
+   ],
+   "mo": "Không lên, không xuống là chữ gì?",
+   "parts": [
+    [
+     "上",
+     "thượng",
+     "lên"
+    ],
+    [
+     "下",
+     "hạ",
+     "xuống"
+    ]
+   ],
+   "truyen": "卡 là 上 (lên) và 下 (xuống) dính làm một: không lên được, không xuống được, mắc kẹt. Ngày nay 卡 còn là cái thẻ: thẻ kẹt trong máy cũng chỉ một chữ.",
+   "tu": [
+    [
+     "银行卡",
+     "yínhángkǎ",
+     "ngân hàng ca",
+     "thẻ ngân hàng"
+    ],
+    [
+     "卡住",
+     "qiǎzhù",
+     "tạp trú",
+     "bị kẹt"
+    ]
+   ],
+   "bai": "Lên không được, xuống không xong: đó là kẹt."
+  }
+ ]
+}
