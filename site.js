@@ -28,9 +28,24 @@ function timGiong() {
   if (!("speechSynthesis" in window)) return;
   const v = speechSynthesis.getVoices().filter(x => /^zh(-|_)?(CN|Hans)?/i.test(x.lang));
   giongZh = v.find(x => /CN/i.test(x.lang)) || v[0] || null;
-  document.querySelectorAll(".nghe").forEach(b => { b.hidden = !giongZh; });
+  document.querySelectorAll(".nghe").forEach(b => { b.hidden = !giongZh && !b.dataset.am; });
 }
 if ("speechSynthesis" in window) { timGiong(); speechSynthesis.addEventListener?.("voiceschanged", timGiong); }
+document.querySelectorAll(".nghe[data-am]").forEach(b => { b.hidden = false; });
+/* phát âm: ưu tiên file giọng thật, không có thì nhờ giọng đọc của máy */
+let amDang = null, goiAm = null;
+function phat(text, am) {
+  const may = () => { if (!("speechSynthesis" in window)) return; try { speechSynthesis.cancel(); const v = giongZh || speechSynthesis.getVoices().find(x => /^zh/i.test(x.lang));
+    const u = new SpeechSynthesisUtterance(text); u.lang = "zh-CN"; if (v) u.voice = v; u.rate = 0.7; speechSynthesis.speak(u); } catch (e) {} };
+  const pack = document.body.dataset.ampack;
+  if (am && pack) {
+    goiAm ||= fetch(pack).then(r => r.json()).catch(() => ({}));
+    goiAm.then(g => { const b = g[am]; if (!b) return may();
+      try { amDang?.pause(); amDang = new Audio("data:audio/mpeg;base64," + b); amDang.play().catch(may); } catch (e) { may(); } });
+    return;
+  }
+  may();
+}
 
 document.querySelectorAll(".khoi").forEach(k => {
   const ch = k.dataset.c, o = k.querySelector(".o"), tt = k.querySelector(".tt");
@@ -47,10 +62,7 @@ document.querySelectorAll(".khoi").forEach(k => {
     b.hideCharacter(); b.quiz({ showHintAfterMisses: 2, highlightOnComplete: true,
       onComplete: s => { tt.textContent = s.totalMistakes ? `Xong! Sai ${s.totalMistakes} nét, tập thêm lần nữa nhé.` : "Giỏi quá! Viết đúng hết các nét."; } });
   });
-  k.querySelector(".nghe")?.addEventListener("click", () => {
-    if (!giongZh) return;
-    try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(ch); u.voice = giongZh; u.lang = giongZh.lang; u.rate = 0.7; speechSynthesis.speak(u); } catch (e) {}
-  });
+  k.querySelector(".nghe")?.addEventListener("click", e => phat(ch, e.currentTarget.dataset.am));
 });
 
 /* chữ tự viết ở đầu trang chủ */
@@ -95,11 +107,24 @@ if (o_tim) {
   if (dau) dau.click(); else loc();
 }
 /* nút nghe câu/chữ trong bài học */
-document.querySelectorAll(".noi").forEach(bt => bt.addEventListener("click", () => {
-  if (!("speechSynthesis" in window)) return;
-  try { speechSynthesis.cancel(); const v = speechSynthesis.getVoices().find(x => /^zh(-|_)?(CN|Hans)?/i.test(x.lang));
-    const u = new SpeechSynthesisUtterance(bt.dataset.noi); u.lang = "zh-CN"; if (v) u.voice = v; u.rate = 0.7; speechSynthesis.speak(u); } catch (e) {}
-}));
+document.querySelectorAll(".noi").forEach(bt => bt.addEventListener("click", () => phat(bt.dataset.noi, bt.dataset.am)));
+/* bài nghe đoán thanh */
+document.querySelectorAll(".quiz").forEach(q => {
+  const ds = JSON.parse(q.dataset.q), kq = q.querySelector(".q-kq"), diem = q.querySelector(".q-diem"), chon = q.querySelectorAll(".q-t");
+  let cur = null, dung = 0, tong = 0, da = false;
+  q.querySelector(".q-nghe").addEventListener("click", () => {
+    if (!cur || da) { cur = ds[Math.floor(Math.random() * ds.length)]; da = false; }
+    phat(cur.c, cur.am); chon.forEach(b => { b.disabled = false; b.classList.remove("dung", "sai"); });
+    kq.textContent = "Thanh mấy?";
+  });
+  chon.forEach(b => b.addEventListener("click", () => {
+    if (!cur || da) return; da = true; tong++;
+    const ok = +b.dataset.t === cur.t; if (ok) dung++;
+    b.classList.add(ok ? "dung" : "sai"); chon.forEach(x => { x.disabled = true; if (+x.dataset.t === cur.t) x.classList.add("dung"); });
+    kq.textContent = (ok ? "Đúng rồi! " : "Chưa đúng. ") + cur.c + " " + cur.p + " là thanh " + cur.t + ". Bấm nghe chữ tiếp theo.";
+    diem.textContent = "Đúng " + dung + "/" + tong;
+  }));
+});
 /* lọc nhóm app trang chủ */
 document.querySelectorAll(".chip2").forEach(bt => bt.addEventListener("click", () => {
   document.querySelectorAll(".chip2").forEach(x => x.setAttribute("aria-pressed", x === bt ? "true" : "false"));
