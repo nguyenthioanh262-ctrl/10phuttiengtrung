@@ -411,3 +411,18 @@ body.nen-trang{background:#fff}
 .tl-ngang img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);box-shadow:0 4px 12px rgba(0,0,0,.08);display:block;margin-bottom:6px}
 .the-tl .nut2{flex-wrap:wrap}
 @media(max-width:600px){.bia-tl{width:88px}.the-tl{padding:12px;gap:12px}.the-tl .tai2,.the-tl .xem2{padding:0 11px}}
+
+/* bộ quà mã 10PHUT, giá mới (31/12/2026) */
+.qua{background:var(--chip);border-radius:18px;padding:18px 16px;scroll-margin-top:76px}
+.qua h2{margin-top:0}.qua-m{margin:0 0 14px}
+.qua-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 16px}
+.qua-ds figure{margin:0}.qua-ds img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.qua-ds figcaption{font-size:14px;line-height:1.35;margin-top:8px}.qua-ds figcaption span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.qua-goi,.qua-nho{display:flex;gap:12px;align-items:center;background:var(--chip);border:1px solid var(--grid);border-radius:14px;padding:10px 12px;text-decoration:none;color:var(--text);font-size:14px;line-height:1.45}
+.qua-goi img,.qua-nho img{flex:none;width:52px;height:auto;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.qua-goi b,.qua-nho b{display:block;font-size:15.5px}
+.qua-nho{margin:18px 0}.qua-nho span{display:block;color:var(--muted)}.qua-nho a{display:inline-block;margin-top:4px;font-weight:700;color:var(--seal)}
+.bv .chuyen{margin:24px 0}
+.gia-2{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:start}
+.gia-2>img{width:100%;height:auto;border-radius:14px}
+@media(max-width:700px){.qua-ds{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-right:-16px}.qua-ds figure{flex:none;width:138px;scroll-snap-align:start}.gia-2{grid-template-columns:minmax(0,1fr)}.gia-2>img{max-width:320px;margin:0 auto}}

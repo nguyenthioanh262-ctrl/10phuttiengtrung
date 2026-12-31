@@ -1,5 +1,7 @@
 {
 const BASE = document.body.dataset.base || "";
+/* chữ đã gộp trang chu- vào bai- (31/12/2026) */
+const GOP = new Set(["bach", "hat-khat", "mang-vong", "nhan-muon", "niem", "no-thu", "phu-phuc", "sau", "ta-huu", "thanh-hoang", "thoi-gian", "thu", "tu", "vong", "y"]);
 const fold = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "d").toLowerCase().replace(/['’\s]+/g, " ").trim();
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const mau = (v) => { const p = document.createElement("span"); p.style.color = `var(${v})`; p.style.display = "none"; document.body.appendChild(p); const c = getComputedStyle(p).color; p.remove(); return c; };
@@ -71,7 +73,7 @@ if (san && window.HanziWriter) {
   const ds = JSON.parse(san.dataset.chay), o = san.querySelector(".o");
   const b = san.querySelector(".chu-chay b"), sp = san.querySelector(".chu-chay span"), a = san.querySelector(".chu-chay a");
   let i = 0, but = null;
-  const hien = () => { const d = ds[i]; b.textContent = d[0] + " · " + d[1]; sp.textContent = d[2]; a.href = BASE + "chu-" + d[3] + ".html"; };
+  const hien = () => { const d = ds[i]; b.textContent = d[0] + " · " + d[1]; sp.textContent = d[2]; a.href = BASE + (GOP.has(d[3]) ? "bai-" : "chu-") + d[3] + ".html"; };
   const chay = () => {
     hien();
     if (!but) but = taoBut(o, ds[i][0]); else but.setCharacter(ds[i][0]);
