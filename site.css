@@ -426,3 +426,5 @@ body.nen-trang{background:#fff}
 .gia-2{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:start}
 .gia-2>img{width:100%;height:auto;border-radius:14px}
 @media(max-width:700px){.qua-ds{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-right:-16px}.qua-ds figure{flex:none;width:138px;scroll-snap-align:start}.gia-2{grid-template-columns:minmax(0,1fr)}.gia-2>img{max-width:320px;margin:0 auto}}
+.dap{background:var(--chip);border-radius:14px;padding:14px 16px;margin:18px 0}.dap .hoi{display:block;font-size:17px;margin-bottom:4px}.dap p{margin:0;line-height:1.75}.dap .zh2{font-family:"LXGW WenKai","KaiTi",serif;font-size:1.3em;color:var(--seal)}
+.tv-anh{margin:0 0 20px}.tv-anh img{flex:none;width:210px;scroll-snap-align:start}.tv-30 th{text-align:left;font-size:13px;color:var(--muted);padding:6px 8px}
