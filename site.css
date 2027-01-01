@@ -428,3 +428,13 @@ body.nen-trang{background:#fff}
 @media(max-width:700px){.qua-ds{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-right:-16px}.qua-ds figure{flex:none;width:138px;scroll-snap-align:start}.gia-2{grid-template-columns:minmax(0,1fr)}.gia-2>img{max-width:320px;margin:0 auto}}
 .dap{background:var(--chip);border-radius:14px;padding:14px 16px;margin:18px 0}.dap .hoi{display:block;font-size:17px;margin-bottom:4px}.dap p{margin:0;line-height:1.75}.dap .zh2{font-family:"LXGW WenKai","KaiTi",serif;font-size:1.3em;color:var(--seal)}
 .tv-anh{margin:0 0 20px}.tv-anh img{flex:none;width:210px;scroll-snap-align:start}.tv-30 th{text-align:left;font-size:13px;color:var(--muted);padding:6px 8px}
+
+/* quà đầu trang (1/1/2027) */
+.band-qua{padding:14px 0}.qua-tren{display:flex;gap:20px;align-items:center;justify-content:space-between;background:#FFF4D6;border:1px solid #F0D898;border-radius:18px;padding:14px 18px;margin:16px 0 18px;color:#3A2A08}
+.band-qua .qua-tren{margin:0}.qt-h{font-size:21px;line-height:1.25;margin:0 0 4px;color:#3A2A08}.qt-chu p{margin:0 0 6px;font-size:15px;line-height:1.5}.qt-chu a{font-weight:700;color:#8A4B00;display:inline-block;padding:4px 0}
+.qt-bia{display:flex;gap:10px;flex:none}.qt-bia img{width:84px;height:auto;border-radius:6px;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.dau-hz{display:grid;gap:14px;padding-top:8px}.dau-hz .qua-tren{margin:0}
+.qua-ds.bon{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tv-h{font-size:16px;margin:16px 0 8px}.tv-luoi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.tv-luoi div{border:1px solid var(--grid);border-radius:10px;padding:8px 4px;text-align:center;font-size:13px;line-height:1.35}.tv-luoi b{display:block;font-family:"LXGW WenKai","KaiTi",serif;font-size:28px;font-weight:400;line-height:1.2}.tv-luoi i{display:block;font-style:normal;font-weight:700}.tv-luoi span{color:var(--muted)}
+@media(max-width:700px){.qua-tren{display:block;padding:12px 14px}.qt-h{font-size:19px}.qt-bia{margin-top:8px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.qt-bia img{width:100%}}
+@media(max-width:420px){.tv-luoi{gap:6px}.tv-luoi div{font-size:12.5px;padding:6px 2px}.tv-luoi b{font-size:25px}}
